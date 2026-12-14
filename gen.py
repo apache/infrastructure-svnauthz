@@ -62,6 +62,7 @@ CI_MAY_STAGE = {
     'parquet',
     'polaris',
     'pekko',
+    'reqsign',
     'solr',
     'groovy',
 }
